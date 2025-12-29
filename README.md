@@ -1,2 +1,12 @@
-# Library_Management_System-
-Library Management System in C++ A console-based application to manage book records, featuring Add, Search, and Display functions. It uses the windows.h library for a customized, color-coded UI and implements efficient array-based data handling for titles, editions, and years. A practical example of C++ logic and terminal styling.
+# Library Management System
+A console-based C++ application to manage book records with a color-coded UI.
+
+## Features
+- **Add Books:** Store titles, years, and editions.
+- **Search:** Quickly find books by title and edition.
+- **UI Styling:** Uses `windows.h` for a better terminal experience.
+
+## How to Run
+1. Download the `main.cpp` file.
+2. Open it in a C++ IDE (like Dev-C++ or Code::Blocks).
+3. Compile and Run (F11).
